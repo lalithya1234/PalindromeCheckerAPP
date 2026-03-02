@@ -3,36 +3,31 @@
 
 
 
+class PalindroneCheckerApp{
 
-/**
- * =====================================================
- * MAIN CLASS -PalindromeCheckerApp
- * =====================================================
- *
- * Use Case 1: Application Entry & Welcome Message
- *
- * Description:
- * This class represents the entry point of the
- * Palindrome Checker Management System.
- *
- * No palindrome logic is implemented yet.
- *
- * @author Lalitya
- * @version 1.0
- */
 
-public class PalindromeCheckerApp {
-
-    /**
-     * Application entry point.
-     * This is the first method executed by the JVM.
-     *
-     * @param args Command-line arguments
+    /*
+     * Application entry point for UC3.
+     * Accepts a string and checks whether it is a palindrome
+     * by reversing it using a loop and comparing both strings.
      */
     public static void main(String[] args) {
 
-        System.out.println("Welcome to the Palindrome Checker Management System");
-        System.out.println("Version : 1.0");
-        System.out.println("System initialized successfully.");
+        // Example input (you can change this value)
+        String input = "madam";
+
+        String reversed = "";
+
+        // Reverse the string using loop (from last character to first)
+        for (int i = input.length() - 1; i >= 0; i--) {
+            reversed += input.charAt(i);
+        }
+
+        // Compare original and reversed string
+        if (input.equals(reversed)) {
+            System.out.println(input + " is a Palindrome.");
+        } else {
+            System.out.println(input + " is NOT a Palindrome.");
+        }
     }
 }
